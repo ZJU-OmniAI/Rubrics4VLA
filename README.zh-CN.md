@@ -3,7 +3,12 @@
   <h1>Rubrics4VLA: Shaping Safer and More Reliable VLA Trajectories with Evolving Rubrics</h1>
   <p>Qiuting Yu<sup>1</sup>, Miao Pan<sup>1</sup>, Jiarun Li<sup>1</sup>, Kaili Liu<sup>2</sup>, Sicheng He<sup>1</sup>, Tao Zhang<sup>1</sup>,<br />Jintao Chen<sup>1</sup>, Yongliang Shen<sup>1</sup>, Xuhong Zhang<sup>1</sup>, Wenqi Zhang<sup>1</sup></p>
   <p><sup>1</sup>Zhejiang University &nbsp; <sup>2</sup>Xidian University</p>
-  <p><a href="README.md">English</a> · <a href="assets/paper/Rubrics4VLA.pdf">论文 PDF</a></p>
+  <p>
+    <a href="https://zju-omniai.github.io/Rubrics4VLA/" title="Project Page"><img src="https://img.shields.io/badge/-Project_Page-1A73E8?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Project Page"></a>
+    <a href="assets/paper/Rubrics4VLA.pdf" title="Paper PDF"><img src="https://img.shields.io/badge/Paper-PDF-B31B1B?style=for-the-badge" alt="Paper PDF"></a>
+    <a href="https://zju-omniai.github.io/Rubrics4VLA/#cite" title="BibTeX"><img src="https://img.shields.io/badge/Cite-BibTeX-428742?style=for-the-badge" alt="Cite BibTeX"></a>
+  </p>
+  <p><a href="README.md">English</a></p>
   <p>机器人能否学会遵守指令中没有明说的物理约束？</p>
 </div>
 
@@ -45,8 +50,8 @@ Vision-Language-Action（VLA）模型通常依赖二元任务成功信号进行�
 ### 1. 获取代码并安装一个基准环境
 
 ```bash
-git clone https://github.com/qiu-66/rubrics4vla-test.git
-cd rubrics4vla-test
+git clone https://github.com/ZJU-OmniAI/Rubrics4VLA.git
+cd Rubrics4VLA
 ```
 
 按需选择一种环境。不同基准使用的策略依赖有所不同。

@@ -33,14 +33,14 @@
       "path": "README.md",
       "origin": "RLinf",
       "relation": "modified",
-      "sha256": "e53e6fecd3c02506a41cc44878bedb9f5406cbee0a9cb5e18522b63e2787aec8",
+      "sha256": "a01c03ba5911b946c81a9d17107bad7ebb05c678a8fdacef20374139bf35c512",
       "upstream_blob": "d02e7defa2ab5ea1465d0357b6762ff5238323af"
     },
     {
       "path": "README.zh-CN.md",
       "origin": "RLinf",
       "relation": "modified",
-      "sha256": "9fc6775f8e91af6d8ccdb94ea3766c93a16880d4ce5c076dcf772a7034c671d8",
+      "sha256": "36f6691a413f286b321fa4b29e2f7227bba9db4ea316c4cac23c6ec2168d8784",
       "upstream_blob": "3d859397f815133042bd8759d7af3a31562a2e71"
     },
     {
