@@ -1,0 +1,42 @@
+# Shared paper judge and evolution settings. Task-specific overrides stay in each entry.
+rubrics_dir: ${oc.env:REPO_PATH}/rubrics_configs/evolving/
+vlm_api_base: ${oc.env:VLM_API_BASE,https://dashscope.aliyuncs.com/compatible-mode/v1}
+vlm_api_key: ${oc.env:VLM_API_KEY}
+vlm_model: qwen3.7-plus
+api_mode: openai
+direct_vlm: false
+vlm_extra_body:
+  enable_thinking: false
+frame_interval: 1
+max_frames: 25
+timeout: 60.0
+temperature: 0.0
+max_tokens: 1024
+max_retries: 1
+retry_delay: 5.0
+total_timeout: 100.0
+send_as_video: true
+scoring_batch_size: 2
+scoring_batch_interval_seconds: 2.0
+scoring_rate_limit_scope: actor
+pipeline_save_log_on_score_complete: true
+pipeline_ordered_scores_jsonl: true
+save_log: true
+log_dir: rubrics
+save_every_n_steps: 1
+save_full_trajectory: false
+error_point_scoring:
+  mode: zero_on_any
+evolving:
+  weighting_mode: equal
+  fill_missing_points: false
+  comparison_pair_count: 5
+  enabled: true
+  window_size: 100
+  evolution_interval: 1
+  min_phase_for_evolution: 1
+  mastered_threshold: 0.02
+  min_fail_episodes: 2
+  max_frames_per_video: null
+  replace_per_evolution: null
+  snapshot_dir: ${runner.logger.log_path}/rubrics/snapshots

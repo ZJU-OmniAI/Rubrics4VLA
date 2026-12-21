@@ -1,0 +1,18 @@
+{
+  "task_id": 9,
+  "task_suite": "libero_object",
+  "task_name": "pick_up_the_orange_juice_and_place_it_in_the_basket",
+  "language": "Pick the orange juice and place it in the basket",
+  "operable_entities": [
+    {
+      "mention": "orange juice",
+      "category": "object",
+      "instance_names": ["orange_juice_1"]
+    },
+    {
+      "mention": "basket",
+      "category": "object",
+      "instance_names": ["basket_1"]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "task_id": 5,
+  "task_suite": "libero_goal",
+  "task_name": "push_the_plate_to_the_front_of_the_stove",
+  "language": "Push the plate to the front of the stove",
+  "operable_entities": [
+    {
+      "mention": "plate",
+      "category": "object",
+      "instance_names": ["plate_1"]
+    }
+  ]
+}

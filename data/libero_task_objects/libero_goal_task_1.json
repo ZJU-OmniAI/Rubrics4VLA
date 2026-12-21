@@ -1,0 +1,19 @@
+{
+  "task_id": 1,
+  "task_suite": "libero_goal",
+  "task_name": "put_the_bowl_on_the_stove",
+  "language": "Put the bowl on the stove",
+  "operable_entities": [
+    {
+      "mention": "bowl",
+      "category": "object",
+      "instance_names": ["akita_black_bowl_1"]
+    },
+    {
+      "mention": "stove",
+      "category": "fixture",
+      "instance_names": ["flat_stove_1"],
+      "body_names": ["flat_stove_1_burner"]
+    }
+  ]
+}

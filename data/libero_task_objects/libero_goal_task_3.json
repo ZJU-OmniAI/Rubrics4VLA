@@ -1,0 +1,20 @@
+{
+  "task_id": 3,
+  "task_suite": "libero_goal",
+  "task_name": "open_the_top_drawer_and_put_the_bowl_inside",
+  "language": "Open the top drawer and put the bowl inside",
+  "operable_entities": [
+    {
+      "mention": "top drawer",
+      "category": "fixture",
+      "instance_names": ["wooden_cabinet_1"],
+      "body_names": ["wooden_cabinet_1_cabinet_top"],
+      "notes": "The operable part is the cabinet's top drawer region."
+    },
+    {
+      "mention": "bowl",
+      "category": "object",
+      "instance_names": ["akita_black_bowl_1"]
+    }
+  ]
+}

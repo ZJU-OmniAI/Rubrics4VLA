@@ -1,0 +1,44 @@
+{
+  "rlinf": {
+    "repository": "https://github.com/RLinf/RLinf",
+    "commit": "cecb589dc1deee68bf172b44931a1f04db4cf35e",
+    "first_downstream_commit": "7509901285d31a2263311d7229899860c1d1facc",
+    "license": "Apache-2.0"
+  },
+  "vendored": {
+    "RoboTwin": {
+      "comparison_commit": "8f0813a9acd8de413de01e14bec23510016dddb8",
+      "equally_matching_commits": [
+        "8f0813a9acd8de413de01e14bec23510016dddb8",
+        "48e76afa8172ec2b806a690a0c1c9cf26ec045ed",
+        "0008ae6800df9f75fc8de7098bacb01735fd8fd2"
+      ],
+      "matching_files": 727,
+      "local_files": 731,
+      "upstream_files": 735,
+      "absent_from_bundle": [
+        "description/_generate_object_prompt.txt",
+        "description/_generate_task_prompt.txt",
+        "description/_generate_task_prompt_schema.txt",
+        "script/requirements.txt"
+      ],
+      "repository": "https://github.com/RLinf/RoboTwin",
+      "version_evidence": "file-blob comparison; exact checkout revision not recorded"
+    },
+    "libero": {
+      "comparison_commit": "0c5e40cc4ae63e09c14e7df6f74481e9ee8585f7",
+      "equally_matching_commits": [
+        "0c5e40cc4ae63e09c14e7df6f74481e9ee8585f7"
+      ],
+      "matching_files": 1115,
+      "local_files": 1116,
+      "upstream_files": 1117,
+      "absent_from_bundle": [
+        ".gitignore"
+      ],
+      "repository": "https://github.com/RLinf/LIBERO",
+      "version_evidence": "file-blob comparison; exact checkout revision not recorded"
+    }
+  },
+  "vendored_comparison_note": "Counts describe the downloaded pre-alignment bundle, before restored files and attribution edits."
+}

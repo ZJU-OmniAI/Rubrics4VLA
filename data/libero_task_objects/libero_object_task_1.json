@@ -1,0 +1,18 @@
+{
+  "task_id": 1,
+  "task_suite": "libero_object",
+  "task_name": "pick_up_the_cream_cheese_and_place_it_in_the_basket",
+  "language": "Pick the cream cheese and place it in the basket",
+  "operable_entities": [
+    {
+      "mention": "cream cheese",
+      "category": "object",
+      "instance_names": ["cream_cheese_1"]
+    },
+    {
+      "mention": "basket",
+      "category": "object",
+      "instance_names": ["basket_1"]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "Please cite this work and acknowledge the upstream projects used in your experiments."
+title: "Rubrics4VLA: Shaping Safer and More Reliable VLA Trajectories with Evolving Rubrics"
+type: software
+license: Apache-2.0
+authors:
+  - family-names: "Yu"
+    given-names: "Qiuting"
+  - family-names: "Pan"
+    given-names: "Miao"
+  - family-names: "Li"
+    given-names: "Jiarun"
+  - family-names: "Liu"
+    given-names: "Kaili"
+  - family-names: "He"
+    given-names: "Sicheng"
+  - family-names: "Zhang"
+    given-names: "Tao"
+  - family-names: "Chen"
+    given-names: "Jintao"
+  - family-names: "Shen"
+    given-names: "Yongliang"
+  - family-names: "Zhang"
+    given-names: "Xuhong"
+  - family-names: "Zhang"
+    given-names: "Wenqi"

@@ -1,0 +1,14 @@
+{
+  "task_id": 7,
+  "task_suite": "libero_goal",
+  "task_name": "turn_on_the_stove",
+  "language": "Turn on the stove",
+  "operable_entities": [
+    {
+      "mention": "stove",
+      "category": "fixture",
+      "instance_names": ["flat_stove_1"],
+      "body_names": ["flat_stove_1_button"]
+    }
+  ]
+}

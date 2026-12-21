@@ -1,0 +1,23 @@
+{
+  "task_id": 1,
+  "task_suite": "libero_10",
+  "task_name": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket",
+  "language": "put both the cream cheese box and the butter in the basket",
+  "operable_entities": [
+    {
+      "mention": "cream cheese box",
+      "category": "object",
+      "instance_names": ["cream_cheese_1"]
+    },
+    {
+      "mention": "butter",
+      "category": "object",
+      "instance_names": ["butter_1"]
+    },
+    {
+      "mention": "basket",
+      "category": "object",
+      "instance_names": ["basket_1"]
+    }
+  ]
+}

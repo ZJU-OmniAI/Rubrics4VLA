@@ -1,0 +1,18 @@
+{
+  "task_id": 8,
+  "task_suite": "libero_goal",
+  "task_name": "put_the_bowl_on_the_plate",
+  "language": "Put the bowl on the plate",
+  "operable_entities": [
+    {
+      "mention": "bowl",
+      "category": "object",
+      "instance_names": ["akita_black_bowl_1"]
+    },
+    {
+      "mention": "plate",
+      "category": "object",
+      "instance_names": ["plate_1"]
+    }
+  ]
+}

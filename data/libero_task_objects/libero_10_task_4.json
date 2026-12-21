@@ -1,0 +1,28 @@
+{
+  "task_id": 4,
+  "task_suite": "libero_10",
+  "task_name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate",
+  "language": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+  "operable_entities": [
+    {
+      "mention": "white mug",
+      "category": "object",
+      "instance_names": ["porcelain_mug_1"]
+    },
+    {
+      "mention": "yellow and white mug",
+      "category": "object",
+      "instance_names": ["white_yellow_mug_1"]
+    },
+    {
+      "mention": "left plate",
+      "category": "object",
+      "instance_names": ["plate_1"]
+    },
+    {
+      "mention": "right plate",
+      "category": "object",
+      "instance_names": ["plate_2"]
+    }
+  ]
+}

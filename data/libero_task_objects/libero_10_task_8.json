@@ -1,0 +1,24 @@
+{
+  "task_id": 8,
+  "task_suite": "libero_10",
+  "task_name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove",
+  "language": "put both moka pots on the stove",
+  "operable_entities": [
+    {
+      "mention": "right moka pot",
+      "category": "object",
+      "instance_names": ["moka_pot_1"]
+    },
+    {
+      "mention": "left moka pot",
+      "category": "object",
+      "instance_names": ["moka_pot_2"]
+    },
+    {
+      "mention": "stove",
+      "category": "fixture",
+      "instance_names": ["flat_stove_1"],
+      "body_names": ["flat_stove_1_burner"]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "task_id": 6,
+  "task_suite": "libero_10",
+  "task_name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate",
+  "language": "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+  "operable_entities": [
+    {
+      "mention": "white mug",
+      "category": "object",
+      "instance_names": ["porcelain_mug_1"]
+    },
+    {
+      "mention": "plate",
+      "category": "object",
+      "instance_names": ["plate_1"]
+    },
+    {
+      "mention": "chocolate pudding",
+      "category": "object",
+      "instance_names": ["chocolate_pudding_1"]
+    },
+    {
+      "mention": "right of the plate",
+      "category": "fixture",
+      "instance_names": ["living_room_table"],
+      "body_names": ["living_room_table_col"]
+    }
+  ]
+}

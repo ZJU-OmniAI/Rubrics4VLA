@@ -1,0 +1,23 @@
+{
+  "task_id": 7,
+  "task_suite": "libero_10",
+  "task_name": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket",
+  "language": "put both the alphabet soup and the cream cheese box in the basket",
+  "operable_entities": [
+    {
+      "mention": "alphabet soup",
+      "category": "object",
+      "instance_names": ["alphabet_soup_1"]
+    },
+    {
+      "mention": "cream cheese box",
+      "category": "object",
+      "instance_names": ["cream_cheese_1"]
+    },
+    {
+      "mention": "basket",
+      "category": "object",
+      "instance_names": ["basket_1"]
+    }
+  ]
+}

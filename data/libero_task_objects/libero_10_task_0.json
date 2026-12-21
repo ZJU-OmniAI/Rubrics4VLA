@@ -1,0 +1,23 @@
+{
+  "task_id": 0,
+  "task_suite": "libero_10",
+  "task_name": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket",
+  "language": "put both the alphabet soup and the tomato sauce in the basket",
+  "operable_entities": [
+    {
+      "mention": "alphabet soup",
+      "category": "object",
+      "instance_names": ["alphabet_soup_1"]
+    },
+    {
+      "mention": "tomato sauce",
+      "category": "object",
+      "instance_names": ["tomato_sauce_1"]
+    },
+    {
+      "mention": "basket",
+      "category": "object",
+      "instance_names": ["basket_1"]
+    }
+  ]
+}

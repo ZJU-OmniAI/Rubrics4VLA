@@ -1,0 +1,12 @@
+# Copyright 2026 The Rubrics4VLA Authors.
+# SPDX-License-Identifier: Apache-2.0
+defaults:
+  - libero_goal_ppo_openpi_privileged
+  - _self_
+runner:
+  logger:
+    experiment_name: libero_goal_ppo_openpi_privileged_distance
+env:
+  train:
+    privileged_reward:
+      mode: distance

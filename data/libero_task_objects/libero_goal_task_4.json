@@ -1,0 +1,19 @@
+{
+  "task_id": 4,
+  "task_suite": "libero_goal",
+  "task_name": "put_the_bowl_on_top_of_the_cabinet",
+  "language": "Put the bowl on top of the cabinet",
+  "operable_entities": [
+    {
+      "mention": "bowl",
+      "category": "object",
+      "instance_names": ["akita_black_bowl_1"]
+    },
+    {
+      "mention": "cabinet",
+      "category": "fixture",
+      "instance_names": ["wooden_cabinet_1"],
+      "body_names": ["wooden_cabinet_1_base"]
+    }
+  ]
+}

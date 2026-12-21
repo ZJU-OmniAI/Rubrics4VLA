@@ -1,0 +1,19 @@
+{
+  "task_id": 2,
+  "task_suite": "libero_10",
+  "task_name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it",
+  "language": "turn on the stove and put the moka pot on it",
+  "operable_entities": [
+    {
+      "mention": "moka pot",
+      "category": "object",
+      "instance_names": ["moka_pot_1"]
+    },
+    {
+      "mention": "stove",
+      "category": "fixture",
+      "instance_names": ["flat_stove_1"],
+      "body_names": ["flat_stove_1_button", "flat_stove_1_burner"]
+    }
+  ]
+}

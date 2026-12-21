@@ -1,0 +1,12 @@
+Rubrics4VLA
+Copyright 2026 Rubrics4VLA contributors.
+
+This distribution includes software developed by the RLinf authors and
+contributors, based on RLinf commit cecb589dc1deee68bf172b44931a1f04db4cf35e.
+Original RLinf copyright and Apache License 2.0 notices are retained.
+Rubrics4VLA modifications and additions are described in UPSTREAM.md and
+in scripts/release/provenance/files.json.
+
+Bundled LIBERO and RoboTwin code retains its original third-party attribution
+and license notices. See the third-party notices in UPSTREAM.md, src/libero/LICENSE, and
+src/RoboTwin/LICENSE. Other per-file upstream notices remain in force.

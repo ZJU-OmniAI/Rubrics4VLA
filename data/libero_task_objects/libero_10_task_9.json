@@ -1,0 +1,19 @@
+{
+  "task_id": 9,
+  "task_suite": "libero_10",
+  "task_name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it",
+  "language": "put the yellow and white mug in the microwave and close it",
+  "operable_entities": [
+    {
+      "mention": "yellow and white mug",
+      "category": "object",
+      "instance_names": ["white_yellow_mug_1"]
+    },
+    {
+      "mention": "microwave",
+      "category": "fixture",
+      "instance_names": ["microwave_1"],
+      "body_names": ["microwave_1_main", "microwave_1_microdoorroot"]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "task_id": 2,
+  "task_suite": "libero_goal",
+  "task_name": "put_the_wine_bottle_on_top_of_the_cabinet",
+  "language": "Put the wine bottle on top of the cabinet",
+  "operable_entities": [
+    {
+      "mention": "wine bottle",
+      "category": "object",
+      "instance_names": ["wine_bottle_1"]
+    },
+    {
+      "mention": "cabinet",
+      "category": "fixture",
+      "instance_names": ["wooden_cabinet_1"],
+      "body_names": ["wooden_cabinet_1_base"]
+    }
+  ]
+}

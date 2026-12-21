@@ -1,0 +1,19 @@
+{
+  "task_id": 3,
+  "task_suite": "libero_10",
+  "task_name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it",
+  "language": "put the black bowl in the bottom drawer of the cabinet and close it",
+  "operable_entities": [
+    {
+      "mention": "black bowl",
+      "category": "object",
+      "instance_names": ["akita_black_bowl_1"]
+    },
+    {
+      "mention": "bottom drawer",
+      "category": "fixture",
+      "instance_names": ["white_cabinet_1"],
+      "body_names": ["white_cabinet_1_cabinet_bottom"]
+    }
+  ]
+}

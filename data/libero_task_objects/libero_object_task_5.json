@@ -1,0 +1,18 @@
+{
+  "task_id": 5,
+  "task_suite": "libero_object",
+  "task_name": "pick_up_the_tomato_sauce_and_place_it_in_the_basket",
+  "language": "Pick the tomato sauce and place it in the basket",
+  "operable_entities": [
+    {
+      "mention": "tomato sauce",
+      "category": "object",
+      "instance_names": ["tomato_sauce_1"]
+    },
+    {
+      "mention": "basket",
+      "category": "object",
+      "instance_names": ["basket_1"]
+    }
+  ]
+}

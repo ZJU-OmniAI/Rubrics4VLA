@@ -1,0 +1,18 @@
+{
+  "task_id": 1,
+  "task_suite": "libero_spatial",
+  "task_name": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate",
+  "language": "Pick the akita black bowl next to the ramekin and place it on the plate",
+  "operable_entities": [
+    {
+      "mention": "black bowl",
+      "category": "object",
+      "instance_names": ["akita_black_bowl_1"]
+    },
+    {
+      "mention": "plate",
+      "category": "object",
+      "instance_names": ["plate_1"]
+    }
+  ]
+}

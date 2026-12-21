@@ -1,0 +1,18 @@
+{
+  "task_id": 7,
+  "task_suite": "libero_object",
+  "task_name": "pick_up_the_milk_and_place_it_in_the_basket",
+  "language": "Pick the milk and place it in the basket",
+  "operable_entities": [
+    {
+      "mention": "milk",
+      "category": "object",
+      "instance_names": ["milk_1"]
+    },
+    {
+      "mention": "basket",
+      "category": "object",
+      "instance_names": ["basket_1"]
+    }
+  ]
+}

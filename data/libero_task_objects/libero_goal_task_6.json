@@ -1,0 +1,18 @@
+{
+  "task_id": 6,
+  "task_suite": "libero_goal",
+  "task_name": "put_the_cream_cheese_in_the_bowl",
+  "language": "Put the cream cheese on the bowl",
+  "operable_entities": [
+    {
+      "mention": "cream cheese",
+      "category": "object",
+      "instance_names": ["cream_cheese_1"]
+    },
+    {
+      "mention": "bowl",
+      "category": "object",
+      "instance_names": ["akita_black_bowl_1"]
+    }
+  ]
+}

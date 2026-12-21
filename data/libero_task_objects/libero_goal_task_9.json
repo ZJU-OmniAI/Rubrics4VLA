@@ -1,0 +1,19 @@
+{
+  "task_id": 9,
+  "task_suite": "libero_goal",
+  "task_name": "put_the_wine_bottle_on_the_rack",
+  "language": "Put the wine bottle on the rack",
+  "operable_entities": [
+    {
+      "mention": "wine bottle",
+      "category": "object",
+      "instance_names": ["wine_bottle_1"]
+    },
+    {
+      "mention": "rack",
+      "category": "fixture",
+      "instance_names": ["wine_rack_1"],
+      "body_names": ["wine_rack_1_main"]
+    }
+  ]
+}

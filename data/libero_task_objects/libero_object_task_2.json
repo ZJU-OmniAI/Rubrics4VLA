@@ -1,0 +1,18 @@
+{
+  "task_id": 2,
+  "task_suite": "libero_object",
+  "task_name": "pick_up_the_salad_dressing_and_place_it_in_the_basket",
+  "language": "Pick the salad dressing and place it in the basket",
+  "operable_entities": [
+    {
+      "mention": "salad dressing",
+      "category": "object",
+      "instance_names": ["salad_dressing_1"]
+    },
+    {
+      "mention": "basket",
+      "category": "object",
+      "instance_names": ["basket_1"]
+    }
+  ]
+}

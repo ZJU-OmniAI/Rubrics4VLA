@@ -1,0 +1,14 @@
+{
+  "task_id": 0,
+  "task_suite": "libero_goal",
+  "task_name": "open_the_middle_drawer_of_the_cabinet",
+  "language": "Open the middle layer of the drawer",
+  "operable_entities": [
+    {
+      "mention": "middle drawer",
+      "category": "fixture",
+      "instance_names": ["wooden_cabinet_1"],
+      "body_names": ["wooden_cabinet_1_cabinet_middle"]
+    }
+  ]
+}

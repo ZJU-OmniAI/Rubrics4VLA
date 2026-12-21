@@ -1,0 +1,19 @@
+# Copyright 2026 The Rubrics4VLA Authors.
+# SPDX-License-Identifier: Apache-2.0
+
+# Appendix C.1: choose exactly one of distance, collision, step (or none).
+mode: none
+alpha: 0.5
+beta: 1.0
+eta: 0.5  # rho in Appendix C.1
+distance_epsilon: 0.01       # metres, fixed before training
+joint_distance_epsilon: 0.01 # native joint units (drawer m / stove rad)
+
+# Predeclared fallback for tasks without successful initial-policy references.
+# Before training, set successful tasks to their reference-trajectory median
+# using src/RLinf/toolkits/prepare_privileged_step_reference.py.
+reference_steps: 160.0
+step_temperature: 40.0
+task_reference_steps: {}
+task_step_temperature: {}
+task_objects_dir: null      # defaults to repo/data/libero_task_objects

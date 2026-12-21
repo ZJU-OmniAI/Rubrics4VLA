@@ -1,0 +1,6 @@
+# Add to the RLinf environment selected for your policy and simulator.
+openai>=1.0,<3
+httpx>=0.27,<0.29
+imageio>=2.31
+imageio-ffmpeg>=0.4.9
+Pillow>=10
