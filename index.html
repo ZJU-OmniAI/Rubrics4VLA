@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="canonical" href="https://zju-omniai.github.io/Rubrics4VLA/">
+<meta property="og:url" content="https://zju-omniai.github.io/Rubrics4VLA/">
+<title>Rubrics4VLA · Evolving rubrics for robot learning</title>
+<meta name="description" content="Rubrics4VLA evaluates physical execution quality and uses evolving rubrics to train safer, more reliable vision-language-action policies.">
+<meta property="og:image" content="https://zju-omniai.github.io/Rubrics4VLA/assets/social-card.png"><link rel="icon" href="assets/logo.png">
+<link rel="stylesheet" href="style.css?v=8"><script defer src="data.js?v=3"></script><script defer src="site.js?v=3"></script>
+</head>
+<body id="top">
+<header><div class="wrap top"><a class="brand" href="#top"><img src="assets/logo.png" alt="">Rubrics4VLA</a>
+<nav><a href="#why">Motivation</a><a href="#film">Video</a><a href="#method">Method</a><a href="#results">Results</a><a href="#real">Robot demos</a><a href="#cite">Cite</a></nav>
+<a class="paper" href="assets/Rubrics4VLA.pdf">Read paper ↗</a></div></header>
+<main>
+<div class="hero"><div class="wrap hero-inner">
+<div class="hero-copy"><div class="eyebrow"><span></span> OmniAI Group &nbsp; / &nbsp; ZJU ACES Lab</div>
+<h1><img src="assets/logo.png" alt="Rubrics4VLA icon"><span class="wordmark">Rubrics<span>4</span>VLA</span></h1>
+<h2>Shaping Safer and More Reliable VLA Trajectories with Evolving Rubrics</h2>
+<div class="actions">
+  <a class="primary" href="#film"><b>▶</b> Watch overview</a>
+  <a class="github" href="https://github.com/ZJU-OmniAI/Rubrics4VLA"><img src="assets/github.svg" alt="" width="18" height="18">GitHub ↗</a>
+  <a href="assets/Rubrics4VLA.pdf">Paper PDF ↗</a>
+</div></div>
+</div>
+<div class="wrap people"><div id="names"></div><div><sup>1</sup> Zhejiang University &nbsp; <sup>2</sup> Xidian University</div></div>
+</div>
+<section id="why" class="wrap">
+<div class="compare">
+  <div class="compare-heading">
+    <div class="k">01 &nbsp; / &nbsp; Motivation</div>
+    <h2>What does success leave out?</h2>
+  </div>
+  <div class="compare-card">
+  <div class="compare-media">
+    <div class="pair-top">
+      <strong>“Put the bowl on the plate.”</strong>
+      <button type="button" id="replay" aria-controls="examples">Ⅱ &nbsp; Pause</button>
+    </div>
+    <div id="examples" class="pair" aria-describedby="observation"></div>
+  </div>
+  <div class="compare-details">
+    <div class="pair-switch" role="group" aria-label="Compare trajectories">
+      <button type="button" data-pair="0" aria-pressed="true" aria-controls="examples observation">Two successes</button>
+      <button type="button" data-pair="1" aria-pressed="false" aria-controls="examples observation">Two failures</button>
+    </div>
+    <p id="observation" aria-live="polite"></p>
+  </div>
+  </div>
+</div>
+<div class="perspectives">
+<article>
+<div class="k">Action evaluation &nbsp; / &nbsp; Figure 1a</div>
+<h3>How well did the robot move?</h3>
+<p>Success rate tells us how often the bowl ended up on the plate. To judge whether we can rely on the robot, we also need to check the physical constraints along the way.</p>
+<div class="constraint"><img src="assets/safety.png" width="76" height="76" alt="A red circle marks contact with a nearby object."><div><h4>Safety</h4><span>Did the gripper leave nearby objects undisturbed?</span></div></div>
+<div class="constraint"><img src="assets/motion.png" width="76" height="76" alt="A direct path contrasts with a long detour."><div><h4>Motion quality</h4><span>Did the arm move smoothly, without needless detours?</span></div></div>
+<div class="constraint"><img src="assets/grip.png" width="76" height="76" alt="The grasp on the bowl is marked in blue."><div><h4>Interaction quality</h4><span>Did the gripper hold the bowl securely and release it in a stable position?</span></div></div>
+</article>
+<article>
+<div class="k">Policy learning &nbsp; / &nbsp; Figure 1b</div>
+<h3>What can the policy learn?</h3>
+<p>Two failures earn zero even if one nearly succeeds. A policy can also get full credit despite a collision. This sparse signal hides progress and can encourage reward hacking. A policy may learn a risky shortcut simply because it works.</p>
+<table class="evidence"><thead><tr><th scope="col">Observed trajectory</th><th scope="col">Binary</th><th scope="col">Rubric</th></tr></thead>
+<tbody id="rewards"></tbody></table>
+<p class="note">Figure 1b shows how the rubric separates attempts with the same outcome. It gives credit for progress and accounts for errors during execution.</p>
+</article></div>
+</section>
+<div class="tint"><section id="film" class="wrap">
+<div class="split"><div class="lead"><div class="k">02 &nbsp; / &nbsp; Video</div><h2>How can robots learn these constraints?</h2>
+<p>As the robot learns, the mistakes change. It used to miss the book. Now it picks it up but leaves it balanced on a divider. How should the training feedback change?</p>
+<div class="tabs"><button data-lan="en" aria-pressed="true">English · 3:37</button><button data-lan="zh" aria-pressed="false">中文 · 3:59</button></div>
+<a class="inline" id="savefilm" download href="assets/Rubrics4VLA-en.mp4">Download video ↓</a></div>
+<video id="talk" controls playsinline preload="none" poster="assets/cover-en.jpg" src="assets/Rubrics4VLA-en.mp4" aria-label="Narrated overview with English and Chinese captions"></video></div>
+<details><summary>Paper abstract</summary><p id="abstract"></p></details>
+</section></div>
+<section id="method" class="wrap">
+<div class="k">03 &nbsp; / &nbsp; Method</div><h2>A rubric that evolves with the policy</h2>
+<p class="intro">A vision-language model builds a rubric for each task from successful and failed attempts. It watches the execution video to assess <strong>progress</strong>, <strong>safety</strong>, <strong>motion quality</strong> and <strong>interaction quality</strong>. The environment reports <strong>success</strong>. Averaging the five scores gives PPO or GRPO one reward at the end of the episode.</p>
+<figure class="method-overview">
+  <a href="assets/overview.png"><img src="assets/overview.png" alt="Rubrics4VLA overview showing task-specific rubric construction, video-based structured judgment during RL, and rubric evolution as error trigger rates fall"></a>
+  <figcaption><strong>Figure 2 · Rubrics4VLA training loop.</strong> Successful and failed rollouts initialize task-specific progress anchors and observable error items. During RL, a VLM judge maps each rollout to those predefined criteria, and the resulting scores are aggregated with environment success into a terminal reward. As a learned error becomes rare, supported errors from recent failures can refresh the rubric.</figcaption>
+</figure>
+<div class="lab"><div><div class="k">Try the example &nbsp; / &nbsp; Appendix A.7</div>
+<h3>Put both cans in the basket</h3><p>One can is in. The gripper misses the second and repeats an unnecessary movement. Change an observation to see how much it matters.</p>
+<div class="reward"><output id="out" aria-live="polite">0.30</output><div>Terminal reward<small id="eq"></small></div></div><button class="reset" id="reset">↺ &nbsp; Restore example</button></div>
+<form id="calc">
+<label><span>Success<small>Environment signal</small></span><select id="success"><option value="0">Unfinished</option><option value="1">Completed</option></select></label>
+<label><span>Progress<small>Furthest stage reached</small></span><select id="progress"><option value="0">No grasp</option><option value=".25">First can grasped</option><option selected value=".5">First can in basket</option><option value=".75">Second can grasped</option><option value="1">Both cans in basket</option></select></label>
+<label><span>Safety<small>Basket moved by a collision</small></span><input id="safety" type="checkbox"></label>
+<label><span>Motion quality<small>Repeated unnecessary moves</small></span><input id="motion" type="checkbox" checked></label>
+<label><span>Interaction quality<small>Missed the second can</small></span><input id="interaction" type="checkbox" checked></label>
+</form></div>
+<p class="note">Checked boxes mark errors. Any listed error sets its dimension to zero. This calculator illustrates the five-way mean using independently editable inputs. The live judge selects from a task-specific list.</p>
+<div class="split evolve"><div><div class="k">Rubric evolution &nbsp; / &nbsp; Figure 4</div><h3>From an empty grasp to a book on the divider</h3><p>Early on, the gripper closes beside the book. Later it grasps the book but leaves it across the divider of the caddy.</p>
+<p>When the trigger rate falls below <strong>2%</strong> in a nonempty window of up to <strong>100</strong> recent judged episodes, we compare failures with high-scoring successes. A supported new error replaces the old one. Without a valid candidate, the rubric stays unchanged.</p></div><a href="assets/evolution.png"><img src="assets/evolution.png" loading="lazy" alt="Illustration of empty grasp and book-on-divider trigger rates during training"></a></div>
+<section class="method-evidence" aria-labelledby="removal-title">
+  <div class="k">Rubric evolution check</div>
+  <h3 id="removal-title">Do removed errors stay rare?</h3>
+  <p>On LIBERO-Goal, we tracked 753 removed error items for 250 additional episodes each. Their mean trigger rate was <strong>0.98%</strong>, and the mean recurrence count was <strong>2.45</strong>. <strong>36.8%</strong> did not recur in the observation window. This short-term result does not establish that an error disappears permanently.</p>
+  <div class="pair charts">
+    <figure><a href="assets/heatmap.png"><img loading="lazy" src="assets/heatmap.png" alt="Trigger rates for 16 interaction errors across training intervals"></a><figcaption>Trigger rates change as training progresses.</figcaption></figure>
+    <figure><a href="assets/removal.png"><img loading="lazy" src="assets/removal.png" alt="Distribution of recurrence counts for removed error items during 250 episodes"></a><figcaption>Recurrences after removal, with a mean of 2.45.</figcaption></figure>
+  </div>
+</section>
+<section class="method-evidence" aria-labelledby="judge-title">
+  <div class="k">Judge validation</div>
+  <h3 id="judge-title">Agreement with expert judgments</h3>
+  <div class="split judge-result">
+    <div><p>On 100 LIBERO videos, Qwen3.7-Plus matched expert judgments on <strong>78%</strong> of progress anchors. Exact agreement on the complete error-ID set was <strong>77%</strong> for safety, <strong>82%</strong> for motion quality and <strong>79%</strong> for interaction quality.</p><p class="note">In a separate LIBERO-Goal comparison, the judge used one quarter of the video frames. Camera angle, sampling and occlusion limit what is observable.</p></div>
+    <figure><a href="assets/judge.png"><img src="assets/judge.png" loading="lazy" alt="Agreement rates between VLM judges and experts for progress, safety, motion and interaction"></a><figcaption>VLM–expert agreement across the four judgment dimensions.</figcaption></figure>
+  </div>
+</section>
+</section>
+<div class="tint"><section id="results" class="wrap">
+<div class="k">04 &nbsp; / &nbsp; Evaluation</div><h2>Fewer collisions and fewer steps</h2>
+<p class="intro">After training we measure task success, improvement in distance to the goal, unintended collisions and execution steps using the environment and logs. On LIBERO, success rates were close at 94.1% for success-only RL and 94.9% for Rubrics4VLA. <strong>Even among successful trials</strong>, mean collisions fell from 1.17 to 0.87, a <strong>25.6% reduction</strong>.</p>
+<div id="bench" class="tabs"><button data-b="0" aria-pressed="true">LIBERO</button><button data-b="1" aria-pressed="false">MetaWorld</button><button data-b="2" aria-pressed="false">RoboTwin2.0</button></div>
+<div id="metrics" aria-live="polite"></div><div id="table"></div>
+<p class="note">Dist. measures improvement in target distance. Collisions count unintended events per episode. Each method has its own subset of successful trials. Changes above are relative to success-only RL across all trajectories.</p>
+<section class="ablation" aria-labelledby="ablation-title">
+  <div class="k">Reward design · LIBERO-Object</div>
+  <h3 id="ablation-title">What contributes to the gains?</h3>
+  <p>Each single-dimension variant adds that reward to task success. The no-evolution variant keeps the initial rubric fixed throughout training. Success rates are close to 100% for all methods in this setting. The full method records the fewest collisions and steps; rubric evolution reduces collisions from 0.48 to 0.30 and steps from 136.7 to 132.1 compared with the static rubric.</p>
+  <div class="scroller" tabindex="0"><table class="ablation-table"><thead><tr><th scope="col">Reward</th><th scope="col">Collisions ↓</th><th scope="col">Steps ↓</th><th scope="col">Time / iter. (s) ↓</th></tr></thead><tbody>
+    <tr><th scope="row">Success only</th><td>0.66</td><td>140.4</td><td>1308.8</td></tr>
+    <tr><th scope="row">Success + progress</th><td>0.50</td><td>139.5</td><td>1323.9</td></tr>
+    <tr><th scope="row">Success + safety</th><td>0.39</td><td>139.6</td><td>1395.5</td></tr>
+    <tr><th scope="row">Success + motion quality</th><td>0.59</td><td>133.4</td><td>1364.6</td></tr>
+    <tr><th scope="row">Success + interaction quality</th><td>0.67</td><td>148.8</td><td>1373.6</td></tr>
+    <tr><th scope="row">Rubrics4VLA, no evolution</th><td>0.48</td><td>136.7</td><td>1361.2</td></tr>
+    <tr class="ours"><th scope="row">Rubrics4VLA</th><td><strong>0.30</strong></td><td><strong>132.1</strong></td><td>1346.2</td></tr>
+  </tbody></table></div>
+  <p class="note">Mean training-iteration time rises by 2.9% from success-only RL (1,308.8 s) to Rubrics4VLA (1,346.2 s). This overhead includes rubric-based judgment and updates.</p>
+</section>
+<details id="detail"><summary>Suite and task breakdowns</summary><h4>LIBERO · Table S13</h4><div id="lib"></div><h4>RoboTwin2.0 · Table S14</h4><div id="twin"></div></details>
+<details><summary>Training cost and stability</summary><p>On LIBERO-Object, an iteration took 1,346.2 seconds with Rubrics4VLA and 1,308.8 seconds with success-only RL. Removing rubric evolution gave 0.48 collisions per trial, compared with 0.30 for the full method.</p><img loading="lazy" src="assets/stability.png" alt="Training stability curves for actor KL and critic loss"></details>
+</section></div>
+<section id="real" class="wrap">
+<div class="k">05 &nbsp; / &nbsp; Sim to real</div><h2>What changed on the robot?</h2>
+<p class="intro">After simulation training, both OpenVLA-OFT policies received 20 real demonstrations per task. Across three tasks on a dual-arm AgileX PiPER platform, Rubrics4VLA succeeded in <strong>45 of 60</strong> trials, compared with <strong>38 of 60</strong> for success-only RL. Human observers counted collisions.</p>
+<div class="demos"><div class="tabs"><button data-demo="can" aria-pressed="true">Move a can</button><button data-demo="cup" aria-pressed="false">Place a cup</button></div><button id="playpair">▶ &nbsp; Play both</button></div>
+<div class="pair" id="pair"></div><p class="note" id="caption"></p>
+<div id="robot"></div>
+</section>
+<div class="tint"><section id="cite" class="wrap">
+<div class="k">06 &nbsp; / &nbsp; Resources</div><h2>Explore the paper and code</h2>
+<div class="downloads"><a href="assets/Rubrics4VLA.pdf">Paper &amp; supplement ↗<small>Full text, experiments and prompts</small></a>
+<a href="https://github.com/ZJU-OmniAI/Rubrics4VLA">GitHub ↗<small>Source code, setup and reproduction guide</small></a></div>
+<div class="demos"><h3>Citation</h3><div><a class="inline" href="assets/citation.bib" download>BibTeX ↓</a><button id="copy">Copy</button></div></div>
+<pre id="bib"></pre></section></div></main>
+<footer><div class="wrap top"><strong>Rubrics4VLA &nbsp; / &nbsp; OmniAI Group</strong><a href="#top">Back to top ↑</a></div></footer>
+</body></html>
