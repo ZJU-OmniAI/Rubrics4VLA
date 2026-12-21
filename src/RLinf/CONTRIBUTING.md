@@ -1,7 +1,7 @@
 <!-- Modified for Rubrics4VLA; derived from RLinf. See UPSTREAM.md. -->
 # Contributing to Rubrics4VLA
 
-Open issues and pull requests at https://github.com/qiu-66/rubrics4vla-test. Explain the observed problem, expected behavior, and relevant validation. Never include API credentials, private datasets or machine-specific experiment logs.
+Open issues and pull requests at https://github.com/ZJU-OmniAI/Rubrics4VLA. Explain the observed problem, expected behavior, and relevant validation. Never include API credentials, private datasets or machine-specific experiment logs.
 
 Preserve original author/license notices. Document modifications to inherited files, and update `scripts/release/provenance/files.json` with `python scripts/release/provenance.py` before a source export. The archived RLinf contribution guide is in `docs/upstream/CONTRIBUTING.md` for historical attribution; its maintainer/CI procedures do not apply to this repository.
 
