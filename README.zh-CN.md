@@ -16,9 +16,9 @@
 
 ## 🎬 项目视频
 
-https://github.com/user-attachments/assets/1c8937f6-47d1-4990-889c-d42afc6080e5
+https://github.com/user-attachments/assets/d8a63fed-c144-4eb1-a3e8-d7e40c550c22
 
-中文讲解 · 03:59 · [直接打开视频](https://github.com/user-attachments/assets/1c8937f6-47d1-4990-889c-d42afc6080e5) · [English narration · 03:37](README.md#project-video)
+中文讲解 · 03:36 · [直接打开视频](https://zju-omniai.github.io/Rubrics4VLA/assets/Rubrics4VLA-zh.mp4?v=2) · [English narration · 03:17](README.md#project-video)
 <br />1080p 下载 · [中文 MP4](assets/videos/rubrics4vla-zh.mp4) · [English MP4](assets/videos/rubrics4vla-en.mp4)
 
 ## 🌟 Overview

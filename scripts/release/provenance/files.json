@@ -33,14 +33,14 @@
       "path": "README.md",
       "origin": "RLinf",
       "relation": "modified",
-      "sha256": "0da1ce632245d53c4c4b593e3ad37ec671a061d2505d9f3914f898773ed8b360",
+      "sha256": "9156b52e2206e037fc9626e56d18b00765854fb4965e05e3cf23da06c358cead",
       "upstream_blob": "d02e7defa2ab5ea1465d0357b6762ff5238323af"
     },
     {
       "path": "README.zh-CN.md",
       "origin": "RLinf",
       "relation": "modified",
-      "sha256": "6bcae5ba2d39d1ce98c39a183979ed0d000910c48657e5b202bfa2f40cf0e83f",
+      "sha256": "49ac90c4401b82301fec083c069cf1a7d80cf098c6579ef8da08cba9ac401aef",
       "upstream_blob": "3d859397f815133042bd8759d7af3a31562a2e71"
     },
     {
@@ -83,13 +83,13 @@
       "path": "assets/videos/rubrics4vla-en.mp4",
       "origin": "Rubrics4VLA project addition",
       "relation": "project-added",
-      "sha256": "ee96bcf84c372d6efc187ead66a402e23d46f8b849d25ec2c24568edbf507a53"
+      "sha256": "009769ba42f00d393535a4e6985ed7b633f89b332a478a206c8bbd330c75aeac"
     },
     {
       "path": "assets/videos/rubrics4vla-zh.mp4",
       "origin": "Rubrics4VLA project addition",
       "relation": "project-added",
-      "sha256": "882ae8fb107877e1a5fd69625f6cbaf93f73aed89c65cad437893f46728e5019"
+      "sha256": "4e7a0d2eb9b4cf5ef2b9d8e0ac911264e26e611696e284e85954649e223552e3"
     },
     {
       "path": "data/libero_task_objects/libero_10_task_0.json",
