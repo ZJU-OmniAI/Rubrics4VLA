@@ -16,10 +16,10 @@
 
 ## 🎬 项目视频
 
-https://github.com/user-attachments/assets/debb2802-9284-496c-aebc-19e7a5d07a0b
+https://github.com/user-attachments/assets/1c8937f6-47d1-4990-889c-d42afc6080e5
 
-中文讲解 · 03:59 · [English narration · 03:37](README.md#project-video)
-<br />1080p 下载 · [中文](assets/videos/rubrics4vla-zh.mp4) · [English](assets/videos/rubrics4vla-en.mp4)
+中文讲解 · 03:59 · [直接打开视频](https://github.com/user-attachments/assets/1c8937f6-47d1-4990-889c-d42afc6080e5) · [English narration · 03:37](README.md#project-video)
+<br />1080p 下载 · [中文 MP4](assets/videos/rubrics4vla-zh.mp4) · [English MP4](assets/videos/rubrics4vla-en.mp4)
 
 ## 🌟 Overview
 
