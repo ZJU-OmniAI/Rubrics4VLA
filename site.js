@@ -43,7 +43,6 @@ function demo(x){
 }
 $('replay').onclick=()=>{pause=!pause;playExamples()};
 bind('pair',demo);demo(0);
-bind('lan',l=>{const v=$('talk');const playing=!v.paused;v.pause();v.poster='assets/cover-'+l+'.jpg';v.src=$('savefilm').href='assets/Rubrics4VLA-'+l+'.mp4?v=2';v.load();if(playing)v.play().catch(()=>{})});
 function calc(){
  const x=[Number($('success').value),Number($('progress').value),...['safety','motion','interaction'].map(id=>Number(!$(id).checked))];
  $('out').value=(x.reduce((a,b)=>a+b)/5).toFixed(2);
