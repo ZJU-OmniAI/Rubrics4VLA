@@ -14,7 +14,7 @@
       "path": "CITATION.cff",
       "origin": "Rubrics4VLA project addition",
       "relation": "project-added",
-      "sha256": "90a9871c7f9cfd2b1152b334a7a7537ac9a0136b463a802854defa1b2f8dda15"
+      "sha256": "45eebba43446fedc58c127d734c8e319920afbe74b0f2e87d3bf1c34dbd56493"
     },
     {
       "path": "LICENSE",
@@ -33,14 +33,14 @@
       "path": "README.md",
       "origin": "RLinf",
       "relation": "modified",
-      "sha256": "7fccc568857213fe0bc5c933d8c63464a15b29f69b24c7eba45b4f20ebf894df",
+      "sha256": "25791d6cab0d48785be3c43687210315c37c4db48ad2ce1d021616888c1270ea",
       "upstream_blob": "d02e7defa2ab5ea1465d0357b6762ff5238323af"
     },
     {
       "path": "README.zh-CN.md",
       "origin": "RLinf",
       "relation": "modified",
-      "sha256": "4cc1d17b4017694a325b9d09f7461b47f96e9af25f215e83b8c2089cfb4554e7",
+      "sha256": "eaf3835358c585ae1c01837d0ff9ca1e5f3e442ada367f2a35a9cff4e4e4a8b9",
       "upstream_blob": "3d859397f815133042bd8759d7af3a31562a2e71"
     },
     {
@@ -65,7 +65,7 @@
       "path": "assets/paper/Rubrics4VLA.pdf",
       "origin": "Rubrics4VLA project addition",
       "relation": "project-added",
-      "sha256": "d789263a70da8ce701e0cd45578cf00545657171503e48f4768ea51e151e1c75"
+      "sha256": "09f49a134ed4f06a06cf665d021c4cd1ab5d093a4abedf3d9c55d4fac74a5ef5"
     },
     {
       "path": "assets/videos/Rubrics4VLA-v2.mp4",
