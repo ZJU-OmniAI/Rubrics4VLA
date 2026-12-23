@@ -66,9 +66,3 @@ bind('b',benchmark);benchmark(0);
 table('lib',['Suite',...cols],paper.libero);
 table('twin',['Task','Method','Success ↑','Success coll. ↓','Steps ↓','Success steps ↓'],paper.robotwin);
 table('robot',['Method','Success ↑','Mean collisions ↓','Mean steps ↓'],paper.real);
-function robot(task){
- $('pair').innerHTML=['Success-only RL','Rubrics4VLA'].map((l,i)=>'<figure>'+movie('real-'+task+'-'+(i?'rubrics':'rl'),l+' · '+task,'controls preload="metadata"')+'<figcaption>'+l+' <span>'+(task==='can'?['Contact with pot','Controlled placement']:['Unsteady placement','Stable placement'])[i]+'</span></figcaption></figure>').join('');
- $('caption').textContent=task==='can'?'Both policies move the can beside the pot. Watch the pot shift slightly in the baseline clip.':'The red cup and blue plate move during placement in the baseline clip. These are selected qualitative examples.';
-}
-$('playpair').onclick=()=>{for(const v of $('pair').querySelectorAll('video')){v.currentTime=0;v.play().catch(()=>{})}};
-bind('demo',robot);robot('can');

@@ -7,11 +7,11 @@
 <title>Rubrics4VLA · Evolving rubrics for robot learning</title>
 <meta name="description" content="Rubrics4VLA evaluates physical execution quality and uses evolving rubrics to train safer, more reliable vision-language-action policies.">
 <meta property="og:image" content="https://zju-omniai.github.io/Rubrics4VLA/assets/social-card.png"><link rel="icon" href="assets/logo.png">
-<link rel="stylesheet" href="style.css?v=8"><script defer src="data.js?v=3"></script><script defer src="site.js?v=5"></script>
+<link rel="stylesheet" href="style.css?v=9"><script defer src="data.js?v=3"></script><script defer src="site.js?v=6"></script>
 </head>
 <body id="top">
 <header><div class="wrap top"><a class="brand" href="#top"><img src="assets/logo.png" alt="">Rubrics4VLA</a>
-<nav><a href="#why">Motivation</a><a href="#film">Video</a><a href="#method">Method</a><a href="#results">Results</a><a href="#real">Robot demos</a><a href="#cite">Cite</a></nav>
+<nav><a href="#why">Motivation</a><a href="#film">Video</a><a href="#method">Method</a><a href="#results">Results</a><a href="#real">Robot results</a><a href="#cite">Cite</a></nav>
 <a class="paper" href="assets/Rubrics4VLA.pdf">Read paper ↗</a></div></header>
 <main>
 <div class="hero"><div class="wrap hero-inner">
@@ -68,10 +68,10 @@
 </article></div>
 </section>
 <div class="tint"><section id="film" class="wrap">
-<div class="split"><div class="lead"><div class="k">02 &nbsp; / &nbsp; Video</div><h2>How can robots learn these constraints?</h2>
+<div class="split"><div class="lead"><div class="k">02 &nbsp; / &nbsp; Video v2</div><h2>How can robots learn these constraints?</h2>
 <p>As the robot learns, the mistakes change. It used to miss the book. Now it picks it up but leaves it balanced on a divider. How should the training feedback change?</p>
-<a class="inline" id="savefilm" download href="assets/Rubrics4VLA-en.mp4?v=2">Download video (3:17, 1080p) ↓</a></div>
-<video id="talk" controls playsinline preload="none" poster="assets/cover-en.jpg" src="assets/Rubrics4VLA-en.mp4?v=2" aria-label="English overview with English and Chinese captions"></video></div>
+<a class="inline" id="savefilm" download href="assets/Rubrics4VLA-v2.mp4">Download v2 (2:44, 1080p) ↓</a></div>
+<video id="talk" controls playsinline preload="none" poster="assets/cover-en.jpg" src="assets/Rubrics4VLA-v2.mp4" aria-label="Rubrics4VLA v2, English overview with English and Chinese captions"></video></div>
 <details><summary>Paper abstract</summary><p id="abstract"></p></details>
 </section></div>
 <section id="method" class="wrap">
@@ -139,8 +139,6 @@
 <section id="real" class="wrap">
 <div class="k">05 &nbsp; / &nbsp; Sim to real</div><h2>What changed on the robot?</h2>
 <p class="intro">After simulation training, both OpenVLA-OFT policies received 20 real demonstrations per task. Across three tasks on a dual-arm AgileX PiPER platform, Rubrics4VLA succeeded in <strong>45 of 60</strong> trials, compared with <strong>38 of 60</strong> for success-only RL. Human observers counted collisions.</p>
-<div class="demos"><div class="tabs"><button data-demo="can" aria-pressed="true">Move a can</button><button data-demo="cup" aria-pressed="false">Place a cup</button></div><button id="playpair">▶ &nbsp; Play both</button></div>
-<div class="pair" id="pair"></div><p class="note" id="caption"></p>
 <div id="robot"></div>
 </section>
 <div class="tint"><section id="cite" class="wrap">
