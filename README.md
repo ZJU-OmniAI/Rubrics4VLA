@@ -14,11 +14,11 @@
 
 <a id="project-video"></a>
 
-## 🎬 Project Video
+## 🎬 Project Video v2
 
-https://github.com/user-attachments/assets/0fa3cdbb-3889-42a6-bb08-fffff27fdf34
+https://github.com/user-attachments/assets/ed485600-994c-429e-8bc7-0e01754483d4
 
-English narration · 03:17 · [Open video directly](https://zju-omniai.github.io/Rubrics4VLA/assets/Rubrics4VLA-en.mp4?v=2) · [Download MP4 (1080p)](assets/videos/rubrics4vla-en.mp4)
+English narration · 02:44 · [Open video directly](https://zju-omniai.github.io/Rubrics4VLA/assets/Rubrics4VLA-v2.mp4) · [Download MP4 (1080p)](assets/videos/Rubrics4VLA-v2.mp4)
 
 ## 🌟 Overview
 
