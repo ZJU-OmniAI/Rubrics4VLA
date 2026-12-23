@@ -9,6 +9,8 @@ const paper = {
     "Tao Zhang",
     "Jintao Chen",
     "Yongliang Shen",
+    "Jianwei Yin",
+    "Yueting Zhuang",
     "Xuhong Zhang",
     "Wenqi Zhang"
   ],
@@ -19,7 +21,7 @@ const paper = {
   "abstract": "Vision-Language-Action (VLA) models have demonstrated promising generalization across robotic manipulation tasks, yet their training and evaluation still rely heavily on a binary success signal: whether the task is completed. This signal provides only a coarse measure of execution quality in two respects. First, task execution entails physical requirements concerning safety, smooth motion, and stable interaction that are often left implicit in natural-language instructions. Second, as a training signal, binary success provides limited discrimination among trajectories: it cannot distinguish complete failures from near-complete attempts, or clean task completions from completions achieved by chance and accompanied by collisions. We therefore introduce Rubrics4VLA, a framework for multidimensional trajectory assessment and reward construction that is agnostic to the VLA policy architecture and reinforcement learning (RL) algorithm. Rubrics4VLA decomposes trajectory quality into five dimensions: success, task progress, safety, motion quality, and interaction quality. A vision-language model (VLM) generates structured, task-specific rubrics and uses them to identify predefined task-progress anchors and observable error items in execution videos, which are then aggregated into a scalar reward for RL. To keep the reward informative as the policy improves, Rubrics4VLA updates its training rubrics using recent error-item trigger statistics and newly observed failure patterns, removing error items that no longer occur and adding newly observed error items. For post-training evaluation, we compare policies using four metrics covering task success rate, target-distance improvement, mean collision count, and mean execution steps. Experiments on LIBERO, MetaWorld, and RoboTwin2.0 show that Rubrics4VLA maintains comparable success rates while reducing the number of collisions and improving execution efficiency.",
   "primary_category_suggestion": "cs.RO",
   "arxiv_id": null,
-  "bib": "@unpublished{yu2026rubrics4vla,\n  title = {{Rubrics4VLA}: Shaping Safer and More Reliable {VLA} Trajectories with Evolving Rubrics},\n  author = {Yu, Qiuting and Pan, Miao and Li, Jiarun and Liu, Kaili and He, Sicheng and Zhang, Tao and Chen, Jintao and Shen, Yongliang and Zhang, Xuhong and Zhang, Wenqi},\n  year = {2026},\n  note = {Preprint}\n}\n",
+  "bib": "@unpublished{yu2026rubrics4vla,\n  title = {{Rubrics4VLA}: Shaping Safer and More Reliable {VLA} Trajectories with Evolving Rubrics},\n  author = {Yu, Qiuting and Pan, Miao and Li, Jiarun and Liu, Kaili and He, Sicheng and Zhang, Tao and Chen, Jintao and Shen, Yongliang and Yin, Jianwei and Zhuang, Yueting and Zhang, Xuhong and Zhang, Wenqi},\n  year = {2026},\n  note = {Preprint}\n}\n",
   "results": [
     [
       "LIBERO",

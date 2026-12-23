@@ -132,7 +132,11 @@ h1{font-weight:700;letter-spacing:-.048em;font-size:clamp(52px,6.1vw,84px)}
 .hero .actions .github:hover{background:#f1f6fe;border-color:#b1c8ec}
 @media(min-width:791px){.downloads{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .hero .people{padding:22px 0 32px;text-align:center}
-#names{justify-content:center;column-gap:20px;row-gap:3px}
+#names{display:grid;grid-template-columns:repeat(6,max-content);justify-content:center;column-gap:20px;row-gap:3px}
+#names span{white-space:nowrap}
+@media(max-width:940px){#names{grid-template-columns:repeat(4,max-content)}}
+@media(max-width:600px){#names{grid-template-columns:repeat(3,max-content)}}
+@media(max-width:420px){#names{grid-template-columns:repeat(2,max-content)}}
 .people>div+div{text-align:center}
 #why>.compare{width:min(100%,980px);margin:30px auto 48px;padding:24px}
 #why #examples{gap:16px}
