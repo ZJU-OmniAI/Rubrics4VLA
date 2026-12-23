@@ -735,8 +735,8 @@
     {
       "path": "src/RLinf/docs/source-en/conf.py",
       "origin": "RLinf",
-      "relation": "unchanged",
-      "sha256": "0852466488620035593627d363010f02d4dc983b13d3502d43dbd4d21ccdd424",
+      "relation": "modified",
+      "sha256": "ed7818b304c4dad6101404fc1511f946168144e551d930dd8930c6f485a25ce2",
       "upstream_blob": "5535431316b426c797aead62623cde84ae64143d"
     },
     {
@@ -1743,8 +1743,8 @@
     {
       "path": "src/RLinf/docs/source-zh/conf.py",
       "origin": "RLinf",
-      "relation": "unchanged",
-      "sha256": "cde22685fc135848631e3a912f9e0bf7129db556e6325cde49c5cec343e4c257",
+      "relation": "modified",
+      "sha256": "2d661640fe721de44d77fd9279f2f60238b2cb5fe9857be0046a4f04ae87cf55",
       "upstream_blob": "4e4df4247f41a396eb76e30f0cbd293cfa5e65e3"
     },
     {
@@ -3011,7 +3011,7 @@
       "path": "src/RLinf/examples/embodiment/config/robotwin_beat_block_hammer_grpo_openvlaoft_rubrics_evolving.yaml",
       "origin": "Rubrics4VLA project addition",
       "relation": "project-added",
-      "sha256": "c077b12ae6403986d028a2ebbe40b8089ea938aa0701585d353c47657b8f6ecf"
+      "sha256": "03cfe8b9fd7a4c1683f74bb13cff45d67e5a40e9dd1c6b874d13e2cacf139d7a"
     },
     {
       "path": "src/RLinf/examples/embodiment/config/robotwin_handover_block_grpo_openvlaoft_rubrics.yaml",
@@ -3023,7 +3023,7 @@
       "path": "src/RLinf/examples/embodiment/config/robotwin_handover_block_grpo_openvlaoft_rubrics_evolving.yaml",
       "origin": "Rubrics4VLA project addition",
       "relation": "project-added",
-      "sha256": "6c75df2cf12419ead194f97725dc9834cec555975929a71b5a5d4277187987a0"
+      "sha256": "c5b3b4065f87fad5767827d086dfd83d799a2bc29de193d1d2861204f7342231"
     },
     {
       "path": "src/RLinf/examples/embodiment/config/robotwin_move_can_pot_grpo_openvlaoft_rubrics_evolving.yaml",

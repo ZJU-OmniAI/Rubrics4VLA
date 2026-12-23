@@ -216,7 +216,7 @@ episode_video_log:
 rubrics:
   rubrics_dir: rubrics_configs/evolving/
   vlm_api_base: "https://open.bigmodel.cn/api/paas/v4"
-  vlm_api_key: 1bc8f6c9b81346798aa5913ed60f5e6b.nEZosTW3VMXxpDKA
+  vlm_api_key: ${oc.env:VLM_API_KEY}
   vlm_model: glm-4.6v
   api_mode: openai
   frame_interval: 1

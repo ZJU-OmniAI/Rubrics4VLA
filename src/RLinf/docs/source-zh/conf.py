@@ -179,8 +179,9 @@ def setup(app):
     )
     app.add_config_value("typesense_port", 9443, "html")
     app.add_config_value("typesense_protocol", "https", "html")
+    # This value is embedded in public HTML. Supply a search-only key, if needed.
     app.add_config_value(
-        "typesense_api_key", "hAvqOEYEbtQwuFvm0SeclKHmCX4QXgs3", "html"
+        "typesense_api_key", os.environ.get("TYPESENSE_SEARCH_ONLY_KEY", ""), "html"
     )
     app.add_config_value("typesense_collection", "infini-RL", "html")
     app.add_config_value("sphinx_env", "development", "html")
