@@ -5,7 +5,7 @@
   <p><sup>1</sup>Zhejiang University &nbsp; <sup>2</sup>Xidian University</p>
   <p>
     <a href="https://zju-omniai.github.io/Rubrics4VLA/" title="Project Page"><img src="https://img.shields.io/badge/-Project_Page-1A73E8?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Project Page"></a>
-    <a href="assets/paper/Rubrics4VLA.pdf" title="Paper PDF"><img src="https://img.shields.io/badge/Paper-PDF-B31B1B?style=for-the-badge" alt="Paper PDF"></a>
+    <a href="https://zju-omniai.github.io/Rubrics4VLA/assets/Rubrics4VLA.pdf" title="Paper PDF"><img src="https://img.shields.io/badge/Paper-PDF-B31B1B?style=for-the-badge" alt="Paper PDF"></a>
     <a href="https://zju-omniai.github.io/Rubrics4VLA/#cite" title="BibTeX"><img src="https://img.shields.io/badge/Cite-BibTeX-428742?style=for-the-badge" alt="Cite BibTeX"></a>
   </p>
   <p><a href="README.zh-CN.md">简体中文</a></p>
